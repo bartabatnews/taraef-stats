@@ -1,5 +1,60 @@
 {
-  "updated": null,
-  "youtube": { "subs": null, "views": null, "videos": null, "items": [], "history": [] },
-  "tiktok": { "followers": null, "likes": null, "videos": null, "items": [], "history": [] }
+  "updated": "2026-11-29T10:34:50.822Z",
+  "youtube": {
+    "subs": 8,
+    "views": 6673,
+    "videos": 14,
+    "items": [
+      {
+        "id": "SxdtXYPa6E8",
+        "title": "القطة ميمي والكرة اللي هربت! ⚽ #shorts",
+        "views": 0,
+        "published": "2026-11-29T03:00:06Z"
+      },
+      {
+        "id": "JI2wICMXgMM",
+        "title": "قصة خيالية: أسرار البيت القديم - الحلقة 2 #shorts",
+        "views": 1,
+        "published": "2026-11-28T20:00:10Z"
+      },
+      {
+        "id": "kfcuUyCaxNE",
+        "title": "قصة خيالية: عمر والروبوت الصغير 🤖 #shorts",
+        "views": 152,
+        "published": "2026-11-28T18:00:15Z"
+      },
+      {
+        "id": "tw0Vr89QpeQ",
+        "title": "إيه الأسخن: سطح الشمس ولا البرق؟ ⚡ #shorts",
+        "views": 374,
+        "published": "2026-11-28T15:00:13Z"
+      },
+      {
+        "id": "mtRi7K5RtlQ",
+        "title": "الأرنب بونبون والجزرة الكبيرة! 🥕 #shorts",
+        "views": 0,
+        "published": "2026-11-28T03:00:21Z"
+      },
+      {
+        "id": "VJytCMaPdEA",
+        "title": "قصة خيالية: أسرار البيت القديم - الحلقة 1 #shorts",
+        "views": 244,
+        "published": "2026-11-27T20:00:05Z"
+      }
+    ],
+    "history": [
+      {
+        "ts": "2026-11-29T10:34:50.822Z",
+        "subs": 8,
+        "views": 6673
+      }
+    ]
+  },
+  "tiktok": {
+    "followers": null,
+    "likes": null,
+    "videos": null,
+    "items": [],
+    "history": []
+  }
 }
