@@ -18,7 +18,7 @@ jobs:
           node-version: '20'
       - name: Fetch stats
         env:
-          YT_KEY: ${{ secrets.YT_KEY }}
+          YT_KEY: ${{ vars.YT_KEY }}
           YT_CHANNEL: ${{ vars.YT_CHANNEL }}
           TT_USER: ${{ vars.TT_USER }}
         run: node fetch-stats.mjs
