@@ -1,14 +1,20 @@
 {
-  "updated": "2026-11-29T17:26:16.618Z",
+  "updated": "2026-11-29T18:23:17.375Z",
   "youtube": {
-    "subs": 9,
+    "subs": 10,
     "views": 6673,
-    "videos": 15,
+    "videos": 16,
     "items": [
+      {
+        "id": "zRF0ayDPs8E",
+        "title": "قصة خيالية: ليلى والكوكب اللي بيغنّي 🪐 #shorts",
+        "views": 3,
+        "published": "2026-11-29T18:00:22Z"
+      },
       {
         "id": "7ULx-MtmWbU",
         "title": "هل القروش أقدم من الأشجار؟ 🦈 #shorts",
-        "views": 271,
+        "views": 460,
         "published": "2026-11-29T15:00:26Z"
       },
       {
@@ -26,20 +32,14 @@
       {
         "id": "kfcuUyCaxNE",
         "title": "قصة خيالية: عمر والروبوت الصغير 🤖 #shorts",
-        "views": 239,
+        "views": 249,
         "published": "2026-11-28T18:00:15Z"
       },
       {
         "id": "tw0Vr89QpeQ",
         "title": "إيه الأسخن: سطح الشمس ولا البرق؟ ⚡ #shorts",
-        "views": 940,
+        "views": 941,
         "published": "2026-11-28T15:00:13Z"
-      },
-      {
-        "id": "mtRi7K5RtlQ",
-        "title": "الأرنب بونبون والجزرة الكبيرة! 🥕 #shorts",
-        "views": 0,
-        "published": "2026-11-28T03:00:21Z"
       }
     ],
     "history": [
@@ -81,6 +81,11 @@
       {
         "ts": "2026-11-29T17:26:16.618Z",
         "subs": 9,
+        "views": 6673
+      },
+      {
+        "ts": "2026-11-29T18:23:17.375Z",
+        "subs": 10,
         "views": 6673
       }
     ]
