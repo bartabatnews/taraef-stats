@@ -1,0 +1,32 @@
+name: refresh-stats
+on:
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: refresh-stats
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch stats
+        env:
+          YT_KEY: ${{ secrets.YT_KEY }}
+          YT_CHANNEL: ${{ vars.YT_CHANNEL }}
+          TT_USER: ${{ vars.TT_USER }}
+        run: node fetch-stats.mjs
+      - name: Commit data.json
+        run: |
+          git config user.name "stats-bot"
+          git config user.email "stats-bot@users.noreply.github.com"
+          if git diff --quiet -- data.json; then echo "no change"; exit 0; fi
+          git add data.json
+          git commit -m "stats: $(date -u +%FT%TZ)"
+          git push
