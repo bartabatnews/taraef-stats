@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-29T18:23:17.375Z",
+  "updated": "2026-11-29T19:35:53.179Z",
   "youtube": {
-    "subs": 10,
-    "views": 6673,
+    "subs": 11,
+    "views": 6711,
     "videos": 16,
     "items": [
       {
         "id": "zRF0ayDPs8E",
         "title": "قصة خيالية: ليلى والكوكب اللي بيغنّي 🪐 #shorts",
-        "views": 3,
+        "views": 116,
         "published": "2026-11-29T18:00:22Z"
       },
       {
         "id": "7ULx-MtmWbU",
         "title": "هل القروش أقدم من الأشجار؟ 🦈 #shorts",
-        "views": 460,
+        "views": 558,
         "published": "2026-11-29T15:00:26Z"
       },
       {
@@ -32,13 +32,13 @@
       {
         "id": "kfcuUyCaxNE",
         "title": "قصة خيالية: عمر والروبوت الصغير 🤖 #shorts",
-        "views": 249,
+        "views": 239,
         "published": "2026-11-28T18:00:15Z"
       },
       {
         "id": "tw0Vr89QpeQ",
         "title": "إيه الأسخن: سطح الشمس ولا البرق؟ ⚡ #shorts",
-        "views": 941,
+        "views": 940,
         "published": "2026-11-28T15:00:13Z"
       }
     ],
@@ -87,6 +87,11 @@
         "ts": "2026-11-29T18:23:17.375Z",
         "subs": 10,
         "views": 6673
+      },
+      {
+        "ts": "2026-11-29T19:35:53.179Z",
+        "subs": 11,
+        "views": 6711
       }
     ]
   },
