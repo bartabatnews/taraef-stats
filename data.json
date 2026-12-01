@@ -1,10 +1,16 @@
 {
-  "updated": "2026-12-01T13:59:03.071Z",
+  "updated": "2026-12-01T16:09:14.733Z",
   "youtube": {
-    "subs": 11,
-    "views": 9444,
-    "videos": 20,
+    "subs": 12,
+    "views": 9615,
+    "videos": 21,
     "items": [
+      {
+        "id": "gTQMJ0dMvmc",
+        "title": "لو الشمس اختفت فجأة؟ ☀️ #shorts",
+        "views": 4,
+        "published": "2026-12-01T15:00:14Z"
+      },
       {
         "id": "hjsnyO-hIIY",
         "title": "البطة بطوط والمظلة الكبيرة! ☂️ #shorts",
@@ -14,13 +20,13 @@
       {
         "id": "yt6mRxsWN0Q",
         "title": "قصة خيالية: نور والنجمة اللي بتغمز 🔭 #shorts",
-        "views": 367,
+        "views": 413,
         "published": "2026-11-30T18:00:37Z"
       },
       {
         "id": "nbE89KamAcM",
         "title": "هل القمر بيبعد عن الأرض؟ 🌙 #shorts",
-        "views": 298,
+        "views": 372,
         "published": "2026-11-30T15:00:05Z"
       },
       {
@@ -32,14 +38,8 @@
       {
         "id": "zRF0ayDPs8E",
         "title": "قصة خيالية: ليلى والكوكب اللي بيغنّي 🪐 #shorts",
-        "views": 528,
+        "views": 585,
         "published": "2026-11-29T18:00:22Z"
-      },
-      {
-        "id": "7ULx-MtmWbU",
-        "title": "هل القروش أقدم من الأشجار؟ 🦈 #shorts",
-        "views": 911,
-        "published": "2026-11-29T15:00:26Z"
       }
     ],
     "history": [
@@ -237,6 +237,11 @@
         "ts": "2026-12-01T13:59:03.071Z",
         "subs": 11,
         "views": 9444
+      },
+      {
+        "ts": "2026-12-01T16:09:14.733Z",
+        "subs": 12,
+        "views": 9615
       }
     ]
   },
