@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-02T09:30:19.912Z",
+  "updated": "2026-12-02T11:55:12.039Z",
   "youtube": {
     "subs": 15,
     "views": 12033,
-    "videos": 23,
+    "videos": 20,
     "items": [
-      {
-        "id": "iSkLBLQXU-g",
-        "title": "القطة ميمي والكشكول الأحمر! 📓 #shorts",
-        "views": 0,
-        "published": "2026-12-02T03:00:10Z"
-      },
       {
         "id": "3X-5EyxbJEY",
         "title": "قصة خيالية: كريم والصوت اللي بينادي 🚀 #shorts",
-        "views": 339,
+        "views": 361,
         "published": "2026-12-01T18:00:10Z"
       },
       {
         "id": "gTQMJ0dMvmc",
         "title": "لو الشمس اختفت فجأة؟ ☀️ #shorts",
-        "views": 1004,
+        "views": 1013,
         "published": "2026-12-01T15:00:14Z"
-      },
-      {
-        "id": "hjsnyO-hIIY",
-        "title": "البطة بطوط والمظلة الكبيرة! ☂️ #shorts",
-        "views": 0,
-        "published": "2026-12-01T03:00:06Z"
       },
       {
         "id": "yt6mRxsWN0Q",
         "title": "قصة خيالية: نور والنجمة اللي بتغمز 🔭 #shorts",
-        "views": 530,
+        "views": 538,
         "published": "2026-11-30T18:00:37Z"
       },
       {
         "id": "nbE89KamAcM",
         "title": "هل القمر بيبعد عن الأرض؟ 🌙 #shorts",
-        "views": 875,
+        "views": 887,
         "published": "2026-11-30T15:00:05Z"
+      },
+      {
+        "id": "3z2b2TYEz7Q",
+        "title": "الفرخة كوكو والبيضة الكبيرة! 🥚 #shorts",
+        "views": 2,
+        "published": "2026-11-30T03:00:26Z"
+      },
+      {
+        "id": "zRF0ayDPs8E",
+        "title": "قصة خيالية: ليلى والكوكب اللي بيغنّي 🪐 #shorts",
+        "views": 741,
+        "published": "2026-11-29T18:00:22Z"
       }
     ],
     "history": [
@@ -280,6 +280,11 @@
       },
       {
         "ts": "2026-12-02T09:30:19.912Z",
+        "subs": 15,
+        "views": 12033
+      },
+      {
+        "ts": "2026-12-02T11:55:12.039Z",
         "subs": 15,
         "views": 12033
       }
