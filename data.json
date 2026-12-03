@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T22:22:59.162Z",
+  "updated": "2026-12-03T00:37:16.150Z",
   "youtube": {
     "subs": 15,
     "views": 12245,
@@ -8,31 +8,31 @@
       {
         "id": "43rdkEJLSSs",
         "title": "أمك عمرها ما طلبت كتير 🤍",
-        "views": 37,
+        "views": 48,
         "published": "2026-12-02T20:00:17Z"
       },
       {
         "id": "9NeyEE4wgts",
         "title": "قصة خيالية: لميس والباب اللي في الصحرا 🚪 #shorts",
-        "views": 0,
+        "views": 17,
         "published": "2026-12-02T18:00:21Z"
       },
       {
         "id": "Ty2SFJA6Jpk",
         "title": "ليه السما لونها أزرق؟ 🌤️ #shorts",
-        "views": 72,
+        "views": 123,
         "published": "2026-12-02T15:00:34Z"
       },
       {
         "id": "3X-5EyxbJEY",
         "title": "قصة خيالية: كريم والصوت اللي بينادي 🚀 #shorts",
-        "views": 483,
+        "views": 494,
         "published": "2026-12-01T18:00:10Z"
       },
       {
         "id": "gTQMJ0dMvmc",
         "title": "لو الشمس اختفت فجأة؟ ☀️ #shorts",
-        "views": 1044,
+        "views": 1064,
         "published": "2026-12-01T15:00:14Z"
       },
       {
@@ -310,6 +310,11 @@
       },
       {
         "ts": "2026-12-02T22:22:59.162Z",
+        "subs": 15,
+        "views": 12245
+      },
+      {
+        "ts": "2026-12-03T00:37:16.150Z",
         "subs": 15,
         "views": 12245
       }
