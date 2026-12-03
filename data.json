@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-03T13:19:47.427Z",
+  "updated": "2026-12-03T15:54:54.222Z",
   "youtube": {
     "subs": 16,
     "views": 12606,
-    "videos": 24,
+    "videos": 25,
     "items": [
+      {
+        "id": "2PkKM2z04zg",
+        "title": "هل لفة الزهرة حوالين نفسها أطول من سنتها؟ 🪐 #shorts",
+        "views": 0,
+        "published": "2026-12-03T15:00:38Z"
+      },
       {
         "id": "SP3OFh2uROk",
         "title": "ليه التلج بيطفو فوق الميه؟ 🧊 #shorts",
-        "views": 630,
+        "views": 749,
         "published": "2026-12-03T03:00:26Z"
       },
       {
         "id": "43rdkEJLSSs",
         "title": "أمك عمرها ما طلبت كتير 🤍",
-        "views": 416,
+        "views": 512,
         "published": "2026-12-02T20:00:17Z"
       },
       {
         "id": "9NeyEE4wgts",
         "title": "قصة خيالية: لميس والباب اللي في الصحرا 🚪 #shorts",
-        "views": 26,
+        "views": 30,
         "published": "2026-12-02T18:00:21Z"
       },
       {
         "id": "Ty2SFJA6Jpk",
         "title": "ليه السما لونها أزرق؟ 🌤️ #shorts",
-        "views": 629,
+        "views": 632,
         "published": "2026-12-02T15:00:34Z"
       },
       {
         "id": "3X-5EyxbJEY",
         "title": "قصة خيالية: كريم والصوت اللي بينادي 🚀 #shorts",
-        "views": 494,
+        "views": 552,
         "published": "2026-12-01T18:00:10Z"
-      },
-      {
-        "id": "gTQMJ0dMvmc",
-        "title": "لو الشمس اختفت فجأة؟ ☀️ #shorts",
-        "views": 1074,
-        "published": "2026-12-01T15:00:14Z"
       }
     ],
     "history": [
@@ -340,6 +340,11 @@
       },
       {
         "ts": "2026-12-03T13:19:47.427Z",
+        "subs": 16,
+        "views": 12606
+      },
+      {
+        "ts": "2026-12-03T15:54:54.222Z",
         "subs": 16,
         "views": 12606
       }
