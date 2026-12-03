@@ -1,14 +1,20 @@
 {
-  "updated": "2026-12-03T00:37:16.150Z",
+  "updated": "2026-12-03T03:16:08.042Z",
   "youtube": {
     "subs": 15,
     "views": 12245,
-    "videos": 23,
+    "videos": 24,
     "items": [
+      {
+        "id": "SP3OFh2uROk",
+        "title": "ليه التلج بيطفو فوق الميه؟ 🧊 #shorts",
+        "views": 0,
+        "published": "2026-12-03T03:00:26Z"
+      },
       {
         "id": "43rdkEJLSSs",
         "title": "أمك عمرها ما طلبت كتير 🤍",
-        "views": 48,
+        "views": 54,
         "published": "2026-12-02T20:00:17Z"
       },
       {
@@ -20,7 +26,7 @@
       {
         "id": "Ty2SFJA6Jpk",
         "title": "ليه السما لونها أزرق؟ 🌤️ #shorts",
-        "views": 123,
+        "views": 125,
         "published": "2026-12-02T15:00:34Z"
       },
       {
@@ -32,14 +38,8 @@
       {
         "id": "gTQMJ0dMvmc",
         "title": "لو الشمس اختفت فجأة؟ ☀️ #shorts",
-        "views": 1064,
+        "views": 1067,
         "published": "2026-12-01T15:00:14Z"
-      },
-      {
-        "id": "yt6mRxsWN0Q",
-        "title": "قصة خيالية: نور والنجمة اللي بتغمز 🔭 #shorts",
-        "views": 559,
-        "published": "2026-11-30T18:00:37Z"
       }
     ],
     "history": [
@@ -315,6 +315,11 @@
       },
       {
         "ts": "2026-12-03T00:37:16.150Z",
+        "subs": 15,
+        "views": 12245
+      },
+      {
+        "ts": "2026-12-03T03:16:08.042Z",
         "subs": 15,
         "views": 12245
       }
