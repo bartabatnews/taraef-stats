@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-06T15:40:51.915Z",
+  "updated": "2026-12-06T16:42:32.143Z",
   "youtube": {
-    "subs": 21,
+    "subs": 22,
     "views": 21762,
     "videos": 32,
     "items": [
       {
         "id": "bCDRlgker5k",
         "title": "ليه بنزوّد يوم في فبراير كل ٤ سنين؟ 📅 #shorts",
-        "views": 2,
+        "views": 350,
         "published": "2026-12-06T15:00:36Z"
       },
       {
         "id": "I9ObwDrnQK4",
         "title": "أعمق نقطة في البحر أعمق من ١٠ كيلومتر! 🌊 #shorts",
-        "views": 555,
+        "views": 814,
         "published": "2026-12-06T03:00:24Z"
       },
       {
         "id": "bL297Fs4oqk",
         "title": "قصة خيالية: منّة والنبتة اللي مين زرعها؟ 🌱",
-        "views": 95,
+        "views": 94,
         "published": "2026-12-05T18:00:07Z"
       },
       {
         "id": "kxCq9vawsUg",
         "title": "ليه المريخ لونه أحمر؟ 🔴 #shorts",
-        "views": 871,
+        "views": 869,
         "published": "2026-12-05T15:00:25Z"
       },
       {
@@ -646,6 +646,11 @@
       {
         "ts": "2026-12-06T15:40:51.915Z",
         "subs": 21,
+        "views": 21762
+      },
+      {
+        "ts": "2026-12-06T16:42:32.143Z",
+        "subs": 22,
         "views": 21762
       }
     ]
