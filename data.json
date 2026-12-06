@@ -1,14 +1,20 @@
 {
-  "updated": "2026-12-06T17:41:03.456Z",
+  "updated": "2026-12-06T18:42:50.121Z",
   "youtube": {
     "subs": 23,
     "views": 21762,
-    "videos": 32,
+    "videos": 33,
     "items": [
+      {
+        "id": "Ti7G6whOPcA",
+        "title": "قصة خيالية: الراديو اللي بيعد الأرقام 📻 #shorts",
+        "views": 0,
+        "published": "2026-12-06T18:00:05Z"
+      },
       {
         "id": "bCDRlgker5k",
         "title": "ليه بنزوّد يوم في فبراير كل ٤ سنين؟ 📅 #shorts",
-        "views": 487,
+        "views": 552,
         "published": "2026-12-06T15:00:36Z"
       },
       {
@@ -20,26 +26,20 @@
       {
         "id": "bL297Fs4oqk",
         "title": "قصة خيالية: منّة والنبتة اللي مين زرعها؟ 🌱",
-        "views": 94,
+        "views": 95,
         "published": "2026-12-05T18:00:07Z"
       },
       {
         "id": "kxCq9vawsUg",
         "title": "ليه المريخ لونه أحمر؟ 🔴 #shorts",
-        "views": 869,
+        "views": 871,
         "published": "2026-12-05T15:00:25Z"
       },
       {
         "id": "gEaYgCdi2Fk",
         "title": "ليه بنشوف نفس وش القمر دايمًا؟ 🌙 #shorts",
-        "views": 861,
+        "views": 854,
         "published": "2026-12-05T03:00:20Z"
-      },
-      {
-        "id": "_QaFBmgm5Ws",
-        "title": "اسأل جدك قبل ما الحكاية تروح معاه 🤍",
-        "views": 47,
-        "published": "2026-12-04T20:00:35Z"
       }
     ],
     "history": [
@@ -655,6 +655,11 @@
       },
       {
         "ts": "2026-12-06T17:41:03.456Z",
+        "subs": 23,
+        "views": 21762
+      },
+      {
+        "ts": "2026-12-06T18:42:50.121Z",
         "subs": 23,
         "views": 21762
       }
