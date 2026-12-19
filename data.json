@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:55:13.658Z",
+  "updated": "2026-12-19T17:23:51.069Z",
   "youtube": {
     "subs": 30,
     "views": 37589,
@@ -8,19 +8,19 @@
       {
         "id": "uS7pjfCyeKE",
         "title": "فيه برق في الأرض ٤٠ مرة كل ثانية ⚡ #shorts",
-        "views": 0,
+        "views": 32,
         "published": "2026-12-19T15:00:22Z"
       },
       {
         "id": "R3iAdnvASvg",
         "title": "أقرب نجم لينا بعد الشمس ⭐ #shorts",
-        "views": 98,
+        "views": 142,
         "published": "2026-12-19T03:00:17Z"
       },
       {
         "id": "YSjgvHUyoZ4",
         "title": "قصة من تأليفنا: كمان خطوتين 👣 #shorts",
-        "views": 27,
+        "views": 29,
         "published": "2026-12-18T20:00:00Z"
       },
       {
@@ -32,7 +32,7 @@
       {
         "id": "NIIqJEgrMjI",
         "title": "زحل أقل كثافة من المية 🌊 #shorts",
-        "views": 115,
+        "views": 128,
         "published": "2026-12-18T15:00:00Z"
       },
       {
@@ -1935,6 +1935,11 @@
       },
       {
         "ts": "2026-12-19T16:55:13.658Z",
+        "subs": 30,
+        "views": 37589
+      },
+      {
+        "ts": "2026-12-19T17:23:51.069Z",
         "subs": 30,
         "views": 37589
       }
