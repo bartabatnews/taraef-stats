@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:07:07.166Z",
+  "updated": "2026-12-19T11:50:27.688Z",
   "youtube": {
     "subs": 30,
     "views": 37351,
@@ -8,25 +8,25 @@
       {
         "id": "R3iAdnvASvg",
         "title": "أقرب نجم لينا بعد الشمس ⭐ #shorts",
-        "views": 60,
+        "views": 85,
         "published": "2026-12-19T03:00:17Z"
       },
       {
         "id": "YSjgvHUyoZ4",
         "title": "قصة من تأليفنا: كمان خطوتين 👣 #shorts",
-        "views": 9,
+        "views": 21,
         "published": "2026-12-18T20:00:00Z"
       },
       {
         "id": "7X4acNn7zXE",
         "title": "قصة خيالية: المكتبة اللي بتستعير الذكريات 📚 #shorts",
-        "views": 24,
+        "views": 28,
         "published": "2026-12-18T18:00:09Z"
       },
       {
         "id": "NIIqJEgrMjI",
         "title": "زحل أقل كثافة من المية 🌊 #shorts",
-        "views": 75,
+        "views": 92,
         "published": "2026-12-18T15:00:00Z"
       },
       {
@@ -1895,6 +1895,11 @@
       },
       {
         "ts": "2026-12-19T11:07:07.166Z",
+        "subs": 30,
+        "views": 37351
+      },
+      {
+        "ts": "2026-12-19T11:50:27.688Z",
         "subs": 30,
         "views": 37351
       }
