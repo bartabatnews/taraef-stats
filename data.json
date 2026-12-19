@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-19T17:23:51.069Z",
+  "updated": "2026-12-19T18:03:04.758Z",
   "youtube": {
     "subs": 30,
     "views": 37589,
-    "videos": 77,
+    "videos": 78,
     "items": [
+      {
+        "id": "CYyVrvsn9RQ",
+        "title": "قصة خيالية: الباب اللي بيفتح على صوت حد 🚪 #shorts",
+        "views": 0,
+        "published": "2026-12-19T18:00:23Z"
+      },
       {
         "id": "uS7pjfCyeKE",
         "title": "فيه برق في الأرض ٤٠ مرة كل ثانية ⚡ #shorts",
-        "views": 32,
+        "views": 0,
         "published": "2026-12-19T15:00:22Z"
       },
       {
         "id": "R3iAdnvASvg",
         "title": "أقرب نجم لينا بعد الشمس ⭐ #shorts",
-        "views": 142,
+        "views": 150,
         "published": "2026-12-19T03:00:17Z"
       },
       {
         "id": "YSjgvHUyoZ4",
         "title": "قصة من تأليفنا: كمان خطوتين 👣 #shorts",
-        "views": 29,
+        "views": 28,
         "published": "2026-12-18T20:00:00Z"
       },
       {
         "id": "7X4acNn7zXE",
         "title": "قصة خيالية: المكتبة اللي بتستعير الذكريات 📚 #shorts",
-        "views": 35,
+        "views": 36,
         "published": "2026-12-18T18:00:09Z"
       },
       {
         "id": "NIIqJEgrMjI",
         "title": "زحل أقل كثافة من المية 🌊 #shorts",
-        "views": 128,
+        "views": 124,
         "published": "2026-12-18T15:00:00Z"
-      },
-      {
-        "id": "Btz7ZEJ9TdA",
-        "title": "العلماء لقوا مكوّن أساسي للحياة في عينة كويكب بينو ☄️ #shorts",
-        "views": 20,
-        "published": "2026-12-18T03:00:36Z"
       }
     ],
     "history": [
@@ -1940,6 +1940,11 @@
       },
       {
         "ts": "2026-12-19T17:23:51.069Z",
+        "subs": 30,
+        "views": 37589
+      },
+      {
+        "ts": "2026-12-19T18:03:04.758Z",
         "subs": 30,
         "views": 37589
       }
