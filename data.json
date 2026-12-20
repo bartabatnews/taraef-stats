@@ -1,32 +1,38 @@
 {
-  "updated": "2026-12-20T19:34:45.630Z",
+  "updated": "2026-12-20T20:14:24.467Z",
   "youtube": {
     "subs": 31,
     "views": 38002,
-    "videos": 82,
+    "videos": 83,
     "items": [
+      {
+        "id": "blOOEmtKWTI",
+        "title": "قصة من تأليفنا: كوبايتين شاي ☕ #shorts",
+        "views": 0,
+        "published": "2026-12-20T20:00:15Z"
+      },
       {
         "id": "2JIlADzStDE",
         "title": "قصة خيالية: التليفون اللي بيرن من سنة فاتت ☎️ #shorts",
-        "views": 0,
+        "views": 1,
         "published": "2026-12-20T18:00:33Z"
       },
       {
         "id": "URkaC0U8OAU",
         "title": "مية متجمدة عند قطب القمر 💧 #shorts",
-        "views": 0,
+        "views": 29,
         "published": "2026-12-20T17:00:12Z"
       },
       {
         "id": "tCmdpzBoQ9E",
         "title": "القطب المغناطيسي للأرض بيتحرك 🧭 #shorts",
-        "views": 12,
+        "views": 27,
         "published": "2026-12-20T15:00:39Z"
       },
       {
         "id": "oThznu6BCtw",
         "title": "قصة من تأليفنا: الورقة اللي على الباب 📝 #shorts",
-        "views": 89,
+        "views": 81,
         "published": "2026-12-19T20:00:14Z"
       },
       {
@@ -34,12 +40,6 @@
         "title": "قصة خيالية: الباب اللي بيفتح على صوت حد 🚪 #shorts",
         "views": 12,
         "published": "2026-12-19T18:00:23Z"
-      },
-      {
-        "id": "uS7pjfCyeKE",
-        "title": "فيه برق في الأرض ٤٠ مرة كل ثانية ⚡ #shorts",
-        "views": 104,
-        "published": "2026-12-19T15:00:22Z"
       }
     ],
     "history": [
@@ -2115,6 +2115,11 @@
       },
       {
         "ts": "2026-12-20T19:34:45.630Z",
+        "subs": 31,
+        "views": 38002
+      },
+      {
+        "ts": "2026-12-20T20:14:24.467Z",
         "subs": 31,
         "views": 38002
       }
