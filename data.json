@@ -1,14 +1,20 @@
 {
-  "updated": "2026-12-20T16:51:34.336Z",
+  "updated": "2026-12-20T17:45:53.959Z",
   "youtube": {
     "subs": 31,
     "views": 38002,
-    "videos": 80,
+    "videos": 81,
     "items": [
+      {
+        "id": "URkaC0U8OAU",
+        "title": "مية متجمدة عند قطب القمر 💧 #shorts",
+        "views": 0,
+        "published": "2026-12-20T17:00:12Z"
+      },
       {
         "id": "tCmdpzBoQ9E",
         "title": "القطب المغناطيسي للأرض بيتحرك 🧭 #shorts",
-        "views": 12,
+        "views": 2,
         "published": "2026-12-20T15:00:39Z"
       },
       {
@@ -26,7 +32,7 @@
       {
         "id": "uS7pjfCyeKE",
         "title": "فيه برق في الأرض ٤٠ مرة كل ثانية ⚡ #shorts",
-        "views": 104,
+        "views": 103,
         "published": "2026-12-19T15:00:22Z"
       },
       {
@@ -34,12 +40,6 @@
         "title": "أقرب نجم لينا بعد الشمس ⭐ #shorts",
         "views": 182,
         "published": "2026-12-19T03:00:17Z"
-      },
-      {
-        "id": "YSjgvHUyoZ4",
-        "title": "قصة من تأليفنا: كمان خطوتين 👣 #shorts",
-        "views": 38,
-        "published": "2026-12-18T20:00:00Z"
       }
     ],
     "history": [
@@ -2100,6 +2100,11 @@
       },
       {
         "ts": "2026-12-20T16:51:34.336Z",
+        "subs": 31,
+        "views": 38002
+      },
+      {
+        "ts": "2026-12-20T17:45:53.959Z",
         "subs": 31,
         "views": 38002
       }
