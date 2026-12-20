@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:56:45.946Z",
+  "updated": "2026-12-20T16:51:34.336Z",
   "youtube": {
     "subs": 31,
     "views": 38002,
@@ -8,19 +8,19 @@
       {
         "id": "tCmdpzBoQ9E",
         "title": "القطب المغناطيسي للأرض بيتحرك 🧭 #shorts",
-        "views": 0,
+        "views": 12,
         "published": "2026-12-20T15:00:39Z"
       },
       {
         "id": "oThznu6BCtw",
         "title": "قصة من تأليفنا: الورقة اللي على الباب 📝 #shorts",
-        "views": 89,
+        "views": 81,
         "published": "2026-12-19T20:00:14Z"
       },
       {
         "id": "CYyVrvsn9RQ",
         "title": "قصة خيالية: الباب اللي بيفتح على صوت حد 🚪 #shorts",
-        "views": 11,
+        "views": 12,
         "published": "2026-12-19T18:00:23Z"
       },
       {
@@ -32,13 +32,13 @@
       {
         "id": "R3iAdnvASvg",
         "title": "أقرب نجم لينا بعد الشمس ⭐ #shorts",
-        "views": 183,
+        "views": 182,
         "published": "2026-12-19T03:00:17Z"
       },
       {
         "id": "YSjgvHUyoZ4",
         "title": "قصة من تأليفنا: كمان خطوتين 👣 #shorts",
-        "views": 37,
+        "views": 38,
         "published": "2026-12-18T20:00:00Z"
       }
     ],
@@ -2095,6 +2095,11 @@
       },
       {
         "ts": "2026-12-20T15:56:45.946Z",
+        "subs": 31,
+        "views": 38002
+      },
+      {
+        "ts": "2026-12-20T16:51:34.336Z",
         "subs": 31,
         "views": 38002
       }
