@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-20T00:51:29.768Z",
+  "updated": "2026-12-20T01:41:36.891Z",
   "youtube": {
     "subs": 30,
     "views": 37589,
-    "videos": 78,
+    "videos": 79,
     "items": [
       {
         "id": "oThznu6BCtw",
         "title": "قصة من تأليفنا: الورقة اللي على الباب 📝 #shorts",
-        "views": 89,
+        "views": 30,
         "published": "2026-12-19T20:00:14Z"
       },
       {
@@ -20,19 +20,19 @@
       {
         "id": "uS7pjfCyeKE",
         "title": "فيه برق في الأرض ٤٠ مرة كل ثانية ⚡ #shorts",
-        "views": 87,
+        "views": 72,
         "published": "2026-12-19T15:00:22Z"
       },
       {
         "id": "R3iAdnvASvg",
         "title": "أقرب نجم لينا بعد الشمس ⭐ #shorts",
-        "views": 175,
+        "views": 168,
         "published": "2026-12-19T03:00:17Z"
       },
       {
         "id": "YSjgvHUyoZ4",
         "title": "قصة من تأليفنا: كمان خطوتين 👣 #shorts",
-        "views": 37,
+        "views": 35,
         "published": "2026-12-18T20:00:00Z"
       },
       {
@@ -1995,6 +1995,11 @@
       },
       {
         "ts": "2026-12-20T00:51:29.768Z",
+        "subs": 30,
+        "views": 37589
+      },
+      {
+        "ts": "2026-12-20T01:41:36.891Z",
         "subs": 30,
         "views": 37589
       }
