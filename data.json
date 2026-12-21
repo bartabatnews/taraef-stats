@@ -1,20 +1,26 @@
 {
-  "updated": "2026-12-21T16:40:59.345Z",
+  "updated": "2026-12-21T17:35:34.610Z",
   "youtube": {
     "subs": 31,
     "views": 38140,
-    "videos": 84,
+    "videos": 85,
     "items": [
+      {
+        "id": "NJFoAhrtwAo",
+        "title": "قلب الشمس حرارته ١٥ مليون درجة ☀️ #shorts",
+        "views": 0,
+        "published": "2026-12-21T17:00:27Z"
+      },
       {
         "id": "SHwKsHrFV70",
         "title": "يوم المريخ أطول من يومك بـ ٤٠ دقيقة 🔴 #shorts",
-        "views": 18,
+        "views": 47,
         "published": "2026-12-21T15:00:09Z"
       },
       {
         "id": "blOOEmtKWTI",
         "title": "قصة من تأليفنا: كوبايتين شاي ☕ #shorts",
-        "views": 36,
+        "views": 44,
         "published": "2026-12-20T20:00:15Z"
       },
       {
@@ -26,7 +32,7 @@
       {
         "id": "URkaC0U8OAU",
         "title": "مية متجمدة عند قطب القمر 💧 #shorts",
-        "views": 46,
+        "views": 45,
         "published": "2026-12-20T17:00:12Z"
       },
       {
@@ -34,12 +40,6 @@
         "title": "القطب المغناطيسي للأرض بيتحرك 🧭 #shorts",
         "views": 54,
         "published": "2026-12-20T15:00:39Z"
-      },
-      {
-        "id": "oThznu6BCtw",
-        "title": "قصة من تأليفنا: الورقة اللي على الباب 📝 #shorts",
-        "views": 81,
-        "published": "2026-12-19T20:00:14Z"
       }
     ],
     "history": [
@@ -2215,6 +2215,11 @@
       },
       {
         "ts": "2026-12-21T16:40:59.345Z",
+        "subs": 31,
+        "views": 38140
+      },
+      {
+        "ts": "2026-12-21T17:35:34.610Z",
         "subs": 31,
         "views": 38140
       }
