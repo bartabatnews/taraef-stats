@@ -1,14 +1,20 @@
 {
-  "updated": "2026-12-22T16:42:28.285Z",
+  "updated": "2026-12-22T17:38:04.474Z",
   "youtube": {
     "subs": 31,
     "views": 38522,
-    "videos": 88,
+    "videos": 89,
     "items": [
+      {
+        "id": "PgDp4RMqe_g",
+        "title": "على تيتان فيه بحار من الميثان 🪐 #shorts",
+        "views": 0,
+        "published": "2026-12-22T17:00:31Z"
+      },
       {
         "id": "NIX4ikaSQuI",
         "title": "محطة الفضاء بتشوف ١٦ شروق في اليوم 🛰️ #shorts",
-        "views": 22,
+        "views": 40,
         "published": "2026-12-22T15:00:06Z"
       },
       {
@@ -20,26 +26,20 @@
       {
         "id": "Amr1GV5Xn_I",
         "title": "قصة خيالية: المحل اللي بيبيع نسيان 🏪 #shorts",
-        "views": 15,
+        "views": 16,
         "published": "2026-12-21T18:00:17Z"
       },
       {
         "id": "NJFoAhrtwAo",
         "title": "قلب الشمس حرارته ١٥ مليون درجة ☀️ #shorts",
-        "views": 118,
+        "views": 123,
         "published": "2026-12-21T17:00:27Z"
       },
       {
         "id": "SHwKsHrFV70",
         "title": "يوم المريخ أطول من يومك بـ ٤٠ دقيقة 🔴 #shorts",
-        "views": 201,
+        "views": 197,
         "published": "2026-12-21T15:00:09Z"
-      },
-      {
-        "id": "blOOEmtKWTI",
-        "title": "قصة من تأليفنا: كوبايتين شاي ☕ #shorts",
-        "views": 44,
-        "published": "2026-12-20T20:00:15Z"
       }
     ],
     "history": [
@@ -2350,6 +2350,11 @@
       },
       {
         "ts": "2026-12-22T16:42:28.285Z",
+        "subs": 31,
+        "views": 38522
+      },
+      {
+        "ts": "2026-12-22T17:38:04.474Z",
         "subs": 31,
         "views": 38522
       }
