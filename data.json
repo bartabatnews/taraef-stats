@@ -1,26 +1,32 @@
 {
-  "updated": "2026-12-23T17:39:48.341Z",
+  "updated": "2026-12-23T18:24:55.014Z",
   "youtube": {
     "subs": 31,
     "views": 38761,
-    "videos": 93,
+    "videos": 94,
     "items": [
+      {
+        "id": "2JXd47M5xHo",
+        "title": "قصة خيالية: كشك التصوير اللي بيصوّر بكرة 📷 #shorts",
+        "views": 0,
+        "published": "2026-12-23T18:00:17Z"
+      },
       {
         "id": "5uiwt1hsACs",
         "title": "البقعة الحمراء أكبر من الأرض 🪐 #shorts",
-        "views": 0,
+        "views": 14,
         "published": "2026-12-23T17:00:37Z"
       },
       {
         "id": "nlGb0-mDw_A",
         "title": "آيو: أكتر مكان فيه براكين في المجموعة الشمسية 🌋 #shorts",
-        "views": 0,
+        "views": 30,
         "published": "2026-12-23T15:00:06Z"
       },
       {
         "id": "xYlxUJoJIFw",
         "title": "قصة من تأليفنا: رسالة كل سنة ✉️ #shorts",
-        "views": 38,
+        "views": 36,
         "published": "2026-12-22T20:00:24Z"
       },
       {
@@ -34,12 +40,6 @@
         "title": "على تيتان فيه بحار من الميثان 🪐 #shorts",
         "views": 79,
         "published": "2026-12-22T17:00:31Z"
-      },
-      {
-        "id": "NIX4ikaSQuI",
-        "title": "محطة الفضاء بتشوف ١٦ شروق في اليوم 🛰️ #shorts",
-        "views": 89,
-        "published": "2026-12-22T15:00:06Z"
       }
     ],
     "history": [
@@ -2485,6 +2485,11 @@
       },
       {
         "ts": "2026-12-23T17:39:48.341Z",
+        "subs": 31,
+        "views": 38761
+      },
+      {
+        "ts": "2026-12-23T18:24:55.014Z",
         "subs": 31,
         "views": 38761
       }
