@@ -1,26 +1,32 @@
 {
-  "updated": "2026-12-24T14:43:31.670Z",
+  "updated": "2026-12-24T15:41:25.843Z",
   "youtube": {
     "subs": 33,
-    "views": 39180,
-    "videos": 95,
+    "views": 39398,
+    "videos": 96,
     "items": [
+      {
+        "id": "gzaTPweWU9s",
+        "title": "إنسيلادوس بيرمي مية في الفضا 💧 #shorts",
+        "views": 0,
+        "published": "2026-12-24T15:00:12Z"
+      },
       {
         "id": "OC45UqLbUoM",
         "title": "قصة من تأليفنا: ألبوم الشجرة 🌳 #shorts",
-        "views": 38,
+        "views": 42,
         "published": "2026-12-23T20:00:37Z"
       },
       {
         "id": "2JXd47M5xHo",
         "title": "قصة خيالية: كشك التصوير اللي بيصوّر بكرة 📷 #shorts",
-        "views": 63,
+        "views": 50,
         "published": "2026-12-23T18:00:17Z"
       },
       {
         "id": "5uiwt1hsACs",
         "title": "البقعة الحمراء أكبر من الأرض 🪐 #shorts",
-        "views": 299,
+        "views": 318,
         "published": "2026-12-23T17:00:37Z"
       },
       {
@@ -34,12 +40,6 @@
         "title": "قصة من تأليفنا: رسالة كل سنة ✉️ #shorts",
         "views": 36,
         "published": "2026-12-22T20:00:24Z"
-      },
-      {
-        "id": "lVtugDB0Qwk",
-        "title": "قصة خيالية: القطار اللي بيوصل بالليل 🚂 #shorts",
-        "views": 34,
-        "published": "2026-12-22T18:00:09Z"
       }
     ],
     "history": [
@@ -2602,6 +2602,11 @@
         "ts": "2026-12-24T14:43:31.670Z",
         "subs": 33,
         "views": 39180
+      },
+      {
+        "ts": "2026-12-24T15:41:25.843Z",
+        "subs": 33,
+        "views": 39398
       }
     ]
   },
