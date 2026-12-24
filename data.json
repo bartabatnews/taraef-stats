@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-23T23:53:53.517Z",
+  "updated": "2026-12-24T00:44:44.824Z",
   "youtube": {
-    "subs": 31,
+    "subs": 32,
     "views": 38761,
-    "videos": 94,
+    "videos": 95,
     "items": [
       {
         "id": "OC45UqLbUoM",
         "title": "قصة من تأليفنا: ألبوم الشجرة 🌳 #shorts",
-        "views": 40,
+        "views": 6,
         "published": "2026-12-23T20:00:37Z"
       },
       {
         "id": "2JXd47M5xHo",
         "title": "قصة خيالية: كشك التصوير اللي بيصوّر بكرة 📷 #shorts",
-        "views": 35,
+        "views": 36,
         "published": "2026-12-23T18:00:17Z"
       },
       {
         "id": "5uiwt1hsACs",
         "title": "البقعة الحمراء أكبر من الأرض 🪐 #shorts",
-        "views": 196,
+        "views": 203,
         "published": "2026-12-23T17:00:37Z"
       },
       {
         "id": "nlGb0-mDw_A",
         "title": "آيو: أكتر مكان فيه براكين في المجموعة الشمسية 🌋 #shorts",
-        "views": 43,
+        "views": 51,
         "published": "2026-12-23T15:00:06Z"
       },
       {
@@ -2526,6 +2526,11 @@
       {
         "ts": "2026-12-23T23:53:53.517Z",
         "subs": 31,
+        "views": 38761
+      },
+      {
+        "ts": "2026-12-24T00:44:44.824Z",
+        "subs": 32,
         "views": 38761
       }
     ]
