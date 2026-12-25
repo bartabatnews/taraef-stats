@@ -1,26 +1,32 @@
 {
-  "updated": "2026-12-25T19:55:30.190Z",
+  "updated": "2026-12-25T20:31:37.670Z",
   "youtube": {
     "subs": 34,
     "views": 39981,
-    "videos": 102,
+    "videos": 103,
     "items": [
+      {
+        "id": "9yMUekvQA4w",
+        "title": "قصة من تأليفنا: كراسة الوصفات 🍲 #shorts",
+        "views": 0,
+        "published": "2026-12-25T20:00:07Z"
+      },
       {
         "id": "FHOhDBt6AUc",
         "title": "قصة خيالية: البير اللي بيرد بعد يوم ⛲ #shorts",
-        "views": 0,
+        "views": 3,
         "published": "2026-12-25T18:00:35Z"
       },
       {
         "id": "9_s15CGVs5Q",
         "title": "فوياجر ١: أبعد جسم صنعه الإنسان 🛰️ #shorts",
-        "views": 18,
+        "views": 47,
         "published": "2026-12-25T17:00:05Z"
       },
       {
         "id": "xvENj2VFqT4",
         "title": "يوم عطارد أطول من سنته 🪐 #shorts",
-        "views": 7,
+        "views": 27,
         "published": "2026-12-25T15:00:39Z"
       },
       {
@@ -34,12 +40,6 @@
         "title": "قصة خيالية: الراجل اللي بيكتب الجو ☁️ #shorts",
         "views": 36,
         "published": "2026-12-24T18:00:15Z"
-      },
-      {
-        "id": "RvM1uvFO458",
-        "title": "نبتون: أسرع رياح في المجموعة الشمسية 💨 #shorts",
-        "views": 291,
-        "published": "2026-12-24T17:00:12Z"
       }
     ],
     "history": [
@@ -2770,6 +2770,11 @@
       },
       {
         "ts": "2026-12-25T19:55:30.190Z",
+        "subs": 34,
+        "views": 39981
+      },
+      {
+        "ts": "2026-12-25T20:31:37.670Z",
         "subs": 34,
         "views": 39981
       }
