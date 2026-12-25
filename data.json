@@ -1,14 +1,20 @@
 {
-  "updated": "2026-12-25T16:37:53.138Z",
+  "updated": "2026-12-25T17:21:05.409Z",
   "youtube": {
     "subs": 33,
     "views": 39981,
-    "videos": 100,
+    "videos": 101,
     "items": [
+      {
+        "id": "9_s15CGVs5Q",
+        "title": "فوياجر ١: أبعد جسم صنعه الإنسان 🛰️ #shorts",
+        "views": 0,
+        "published": "2026-12-25T17:00:05Z"
+      },
       {
         "id": "xvENj2VFqT4",
         "title": "يوم عطارد أطول من سنته 🪐 #shorts",
-        "views": 7,
+        "views": 16,
         "published": "2026-12-25T15:00:39Z"
       },
       {
@@ -20,26 +26,20 @@
       {
         "id": "Iti5kEc_I8Q",
         "title": "قصة خيالية: الراجل اللي بيكتب الجو ☁️ #shorts",
-        "views": 35,
+        "views": 36,
         "published": "2026-12-24T18:00:15Z"
       },
       {
         "id": "RvM1uvFO458",
         "title": "نبتون: أسرع رياح في المجموعة الشمسية 💨 #shorts",
-        "views": 213,
+        "views": 288,
         "published": "2026-12-24T17:00:12Z"
       },
       {
         "id": "gzaTPweWU9s",
         "title": "إنسيلادوس بيرمي مية في الفضا 💧 #shorts",
-        "views": 68,
+        "views": 69,
         "published": "2026-12-24T15:00:12Z"
-      },
-      {
-        "id": "OC45UqLbUoM",
-        "title": "قصة من تأليفنا: ألبوم الشجرة 🌳 #shorts",
-        "views": 39,
-        "published": "2026-12-23T20:00:37Z"
       }
     ],
     "history": [
@@ -2750,6 +2750,11 @@
       },
       {
         "ts": "2026-12-25T16:37:53.138Z",
+        "subs": 33,
+        "views": 39981
+      },
+      {
+        "ts": "2026-12-25T17:21:05.409Z",
         "subs": 33,
         "views": 39981
       }
