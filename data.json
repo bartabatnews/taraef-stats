@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-26T16:55:23.176Z",
+  "updated": "2026-12-26T17:26:11.187Z",
   "youtube": {
     "subs": 34,
     "views": 40447,
-    "videos": 104,
+    "videos": 105,
     "items": [
+      {
+        "id": "rA4fgFGOcCg",
+        "title": "جانيميد أكبر من عطارد 🪐 #shorts",
+        "views": 0,
+        "published": "2026-12-26T17:00:06Z"
+      },
       {
         "id": "NwEB0HsEGgU",
         "title": "حلقات زحل مش قطعة واحدة 🪐 #shorts",
-        "views": 33,
+        "views": 48,
         "published": "2026-12-26T15:00:35Z"
       },
       {
         "id": "9yMUekvQA4w",
         "title": "قصة من تأليفنا: كراسة الوصفات 🍲 #shorts",
-        "views": 26,
+        "views": 24,
         "published": "2026-12-25T20:00:07Z"
       },
       {
         "id": "FHOhDBt6AUc",
         "title": "قصة خيالية: البير اللي بيرد بعد يوم ⛲ #shorts",
-        "views": 15,
+        "views": 10,
         "published": "2026-12-25T18:00:35Z"
       },
       {
         "id": "9_s15CGVs5Q",
         "title": "فوياجر ١: أبعد جسم صنعه الإنسان 🛰️ #shorts",
-        "views": 93,
+        "views": 90,
         "published": "2026-12-25T17:00:05Z"
       },
       {
         "id": "xvENj2VFqT4",
         "title": "يوم عطارد أطول من سنته 🪐 #shorts",
-        "views": 27,
+        "views": 21,
         "published": "2026-12-25T15:00:39Z"
-      },
-      {
-        "id": "Mp0ng6guCog",
-        "title": "قصة من تأليفنا: دقيقتين زيادة 🚌 #shorts",
-        "views": 32,
-        "published": "2026-12-24T20:00:03Z"
       }
     ],
     "history": [
@@ -2905,6 +2905,11 @@
       },
       {
         "ts": "2026-12-26T16:55:23.176Z",
+        "subs": 34,
+        "views": 40447
+      },
+      {
+        "ts": "2026-12-26T17:26:11.187Z",
         "subs": 34,
         "views": 40447
       }
