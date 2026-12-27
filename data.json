@@ -1,10 +1,16 @@
 {
-  "updated": "2026-12-27T19:52:45.570Z",
+  "updated": "2026-12-27T20:27:26.105Z",
   "youtube": {
     "subs": 35,
     "views": 40784,
-    "videos": 110,
+    "videos": 111,
     "items": [
+      {
+        "id": "l1Tkjy_-Ck8",
+        "title": "قصة من تأليفنا: الطبق الزيادة 🍲 #shorts",
+        "views": 0,
+        "published": "2026-12-27T20:00:39Z"
+      },
       {
         "id": "gev0ATudM54",
         "title": "قصة خيالية: الجسر اللي بيظهر بالليل 🌉 #shorts",
@@ -14,13 +20,13 @@
       {
         "id": "S1SQukEX6_c",
         "title": "فوبوس بيقرب من المريخ 🌑 #shorts",
-        "views": 5,
+        "views": 3,
         "published": "2026-12-27T17:00:04Z"
       },
       {
         "id": "Ts2W-83GfwM",
         "title": "بلوتو: من الكوكب التاسع لكوكب قزم 🪐 #shorts",
-        "views": 20,
+        "views": 16,
         "published": "2026-12-27T15:00:15Z"
       },
       {
@@ -32,14 +38,8 @@
       {
         "id": "9W_PFwOzkkI",
         "title": "قصة خيالية: الفانوس اللي بينوّر لغيرك 🏮 #shorts",
-        "views": 5,
+        "views": 4,
         "published": "2026-12-26T18:00:08Z"
-      },
-      {
-        "id": "rA4fgFGOcCg",
-        "title": "جانيميد أكبر من عطارد 🪐 #shorts",
-        "views": 128,
-        "published": "2026-12-26T17:00:06Z"
       }
     ],
     "history": [
@@ -3080,6 +3080,11 @@
       },
       {
         "ts": "2026-12-27T19:52:45.570Z",
+        "subs": 35,
+        "views": 40784
+      },
+      {
+        "ts": "2026-12-27T20:27:26.105Z",
         "subs": 35,
         "views": 40784
       }
