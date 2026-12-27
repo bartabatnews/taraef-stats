@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T11:17:09.986Z",
+  "updated": "2026-12-27T11:54:40.566Z",
   "youtube": {
-    "subs": 34,
+    "subs": 35,
     "views": 40598,
     "videos": 107,
     "items": [
@@ -14,19 +14,19 @@
       {
         "id": "9W_PFwOzkkI",
         "title": "قصة خيالية: الفانوس اللي بينوّر لغيرك 🏮 #shorts",
-        "views": 0,
+        "views": 1,
         "published": "2026-12-26T18:00:08Z"
       },
       {
         "id": "rA4fgFGOcCg",
         "title": "جانيميد أكبر من عطارد 🪐 #shorts",
-        "views": 25,
+        "views": 51,
         "published": "2026-12-26T17:00:06Z"
       },
       {
         "id": "NwEB0HsEGgU",
         "title": "حلقات زحل مش قطعة واحدة 🪐 #shorts",
-        "views": 244,
+        "views": 301,
         "published": "2026-12-26T15:00:35Z"
       },
       {
@@ -3021,6 +3021,11 @@
       {
         "ts": "2026-12-27T11:17:09.986Z",
         "subs": 34,
+        "views": 40598
+      },
+      {
+        "ts": "2026-12-27T11:54:40.566Z",
+        "subs": 35,
         "views": 40598
       }
     ]
