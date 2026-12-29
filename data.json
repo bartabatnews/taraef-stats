@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-29T11:19:34.534Z",
+  "updated": "2026-12-29T18:57:35.453Z",
   "youtube": {
     "subs": 35,
-    "views": 41289,
-    "videos": 115,
+    "views": 41311,
+    "videos": 118,
     "items": [
+      {
+        "id": "MiEKjZeBxLM",
+        "title": "قصة خيالية: الحوش اللي بيسمع الكلام 🌱 #shorts",
+        "views": 0,
+        "published": "2026-12-29T18:00:37Z"
+      },
+      {
+        "id": "XZ5BL1n_v44",
+        "title": "السنة على نبتون ١٦٥ سنة أرضية 🪐 #shorts",
+        "views": 20,
+        "published": "2026-12-29T17:00:27Z"
+      },
+      {
+        "id": "7ixOcx-rfQk",
+        "title": "الزهرة أسخن كوكب مش عطارد 🔥 #shorts",
+        "views": 52,
+        "published": "2026-12-29T15:00:24Z"
+      },
       {
         "id": "1dAWPcwVJL4",
         "title": "قصة من تأليفنا: المحل اللي بيفتح قبل الفجر 🏪 #shorts",
-        "views": 0,
+        "views": 21,
         "published": "2026-12-28T20:00:31Z"
       },
       {
         "id": "meMuzELAU2w",
         "title": "قصة خيالية: المركب اللي بيرجع لوحده ⛵ #shorts",
-        "views": 1,
+        "views": 8,
         "published": "2026-12-28T18:00:30Z"
       },
       {
         "id": "4OIIzU6Zuw4",
         "title": "الشمس بتقلب مغناطيسيًا كل ١١ سنة ☀️ #shorts",
-        "views": 1,
+        "views": 73,
         "published": "2026-12-28T17:00:25Z"
-      },
-      {
-        "id": "bj_yrGNM-P8",
-        "title": "تريتون بيلف بالعكس 🪐 #shorts",
-        "views": 22,
-        "published": "2026-12-28T15:00:04Z"
-      },
-      {
-        "id": "l1Tkjy_-Ck8",
-        "title": "قصة من تأليفنا: الطبق الزيادة 🍲 #shorts",
-        "views": 4,
-        "published": "2026-12-27T20:00:39Z"
-      },
-      {
-        "id": "gev0ATudM54",
-        "title": "قصة خيالية: الجسر اللي بيظهر بالليل 🌉 #shorts",
-        "views": 1,
-        "published": "2026-12-27T18:00:27Z"
       }
     ],
     "history": [
@@ -3172,6 +3172,11 @@
         "ts": "2026-12-29T11:19:34.534Z",
         "subs": 35,
         "views": 41289
+      },
+      {
+        "ts": "2026-12-29T18:57:35.453Z",
+        "subs": 35,
+        "views": 41311
       }
     ]
   },
