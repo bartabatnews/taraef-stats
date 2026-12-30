@@ -1,32 +1,38 @@
 {
-  "updated": "2026-12-29T18:57:35.453Z",
+  "updated": "2026-12-30T00:21:03.917Z",
   "youtube": {
     "subs": 35,
     "views": 41311,
-    "videos": 118,
+    "videos": 119,
     "items": [
+      {
+        "id": "d4DnaJI0ylc",
+        "title": "قصة من تأليفنا: الأوشحة على المقاعد 🧣 #shorts",
+        "views": 4,
+        "published": "2026-12-29T20:00:39Z"
+      },
       {
         "id": "MiEKjZeBxLM",
         "title": "قصة خيالية: الحوش اللي بيسمع الكلام 🌱 #shorts",
-        "views": 0,
+        "views": 7,
         "published": "2026-12-29T18:00:37Z"
       },
       {
         "id": "XZ5BL1n_v44",
         "title": "السنة على نبتون ١٦٥ سنة أرضية 🪐 #shorts",
-        "views": 20,
+        "views": 68,
         "published": "2026-12-29T17:00:27Z"
       },
       {
         "id": "7ixOcx-rfQk",
         "title": "الزهرة أسخن كوكب مش عطارد 🔥 #shorts",
-        "views": 52,
+        "views": 114,
         "published": "2026-12-29T15:00:24Z"
       },
       {
         "id": "1dAWPcwVJL4",
         "title": "قصة من تأليفنا: المحل اللي بيفتح قبل الفجر 🏪 #shorts",
-        "views": 21,
+        "views": 24,
         "published": "2026-12-28T20:00:31Z"
       },
       {
@@ -34,12 +40,6 @@
         "title": "قصة خيالية: المركب اللي بيرجع لوحده ⛵ #shorts",
         "views": 8,
         "published": "2026-12-28T18:00:30Z"
-      },
-      {
-        "id": "4OIIzU6Zuw4",
-        "title": "الشمس بتقلب مغناطيسيًا كل ١١ سنة ☀️ #shorts",
-        "views": 73,
-        "published": "2026-12-28T17:00:25Z"
       }
     ],
     "history": [
@@ -3175,6 +3175,11 @@
       },
       {
         "ts": "2026-12-29T18:57:35.453Z",
+        "subs": 35,
+        "views": 41311
+      },
+      {
+        "ts": "2026-12-30T00:21:03.917Z",
         "subs": 35,
         "views": 41311
       }
