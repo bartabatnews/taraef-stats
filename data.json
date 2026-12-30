@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-30T07:14:49.745Z",
+  "updated": "2026-12-30T15:18:21.430Z",
   "youtube": {
     "subs": 35,
-    "views": 41694,
-    "videos": 119,
+    "views": 42021,
+    "videos": 120,
     "items": [
+      {
+        "id": "YfBzQYLTr80",
+        "title": "أول جملة في أي مكالمة شغل: Good morning, how can I help you? 💬 #shorts",
+        "views": 2,
+        "published": "2026-12-30T15:00:10Z"
+      },
+      {
+        "id": "PG0I5YCuzFE",
+        "title": "سيريس أكبر جسم في حزام الكويكبات 🪨 #shorts",
+        "views": 0,
+        "published": "2026-12-30T15:00:07Z"
+      },
       {
         "id": "d4DnaJI0ylc",
         "title": "قصة من تأليفنا: الأوشحة على المقاعد 🧣 #shorts",
-        "views": 8,
+        "views": 12,
         "published": "2026-12-29T20:00:39Z"
       },
       {
         "id": "MiEKjZeBxLM",
         "title": "قصة خيالية: الحوش اللي بيسمع الكلام 🌱 #shorts",
-        "views": 8,
+        "views": 10,
         "published": "2026-12-29T18:00:37Z"
       },
       {
         "id": "XZ5BL1n_v44",
         "title": "السنة على نبتون ١٦٥ سنة أرضية 🪐 #shorts",
-        "views": 75,
+        "views": 112,
         "published": "2026-12-29T17:00:27Z"
       },
       {
         "id": "7ixOcx-rfQk",
         "title": "الزهرة أسخن كوكب مش عطارد 🔥 #shorts",
-        "views": 138,
+        "views": 460,
         "published": "2026-12-29T15:00:24Z"
-      },
-      {
-        "id": "1dAWPcwVJL4",
-        "title": "قصة من تأليفنا: المحل اللي بيفتح قبل الفجر 🏪 #shorts",
-        "views": 25,
-        "published": "2026-12-28T20:00:31Z"
-      },
-      {
-        "id": "meMuzELAU2w",
-        "title": "قصة خيالية: المركب اللي بيرجع لوحده ⛵ #shorts",
-        "views": 8,
-        "published": "2026-12-28T18:00:30Z"
       }
     ],
     "history": [
@@ -3187,6 +3187,11 @@
         "ts": "2026-12-30T07:14:49.745Z",
         "subs": 35,
         "views": 41694
+      },
+      {
+        "ts": "2026-12-30T15:18:21.430Z",
+        "subs": 35,
+        "views": 42021
       }
     ]
   },
