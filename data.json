@@ -1,20 +1,32 @@
 {
-  "updated": "2026-12-31T09:03:15.530Z",
+  "updated": "2026-12-31T17:21:13.647Z",
   "youtube": {
     "subs": 36,
-    "views": 42264,
-    "videos": 120,
+    "views": 42588,
+    "videos": 123,
     "items": [
+      {
+        "id": "OWAYzsP4aIM",
+        "title": "قفلة المكالمة: Thank you for calling ☎️ #shorts",
+        "views": 0,
+        "published": "2026-12-31T17:00:28Z"
+      },
+      {
+        "id": "UEoKK7sqO9c",
+        "title": "الاسم الغريب: قول للعميل الجملة دي 🎧 #shorts",
+        "views": 6,
+        "published": "2026-12-31T15:00:16Z"
+      },
       {
         "id": "YfBzQYLTr80",
         "title": "أول جملة في أي مكالمة شغل: Good morning, how can I help you? 💬 #shorts",
-        "views": 34,
+        "views": 50,
         "published": "2026-12-30T15:00:10Z"
       },
       {
         "id": "PG0I5YCuzFE",
         "title": "سيريس أكبر جسم في حزام الكويكبات 🪨 #shorts",
-        "views": 97,
+        "views": 101,
         "published": "2026-12-30T15:00:07Z"
       },
       {
@@ -28,18 +40,6 @@
         "title": "قصة خيالية: الحوش اللي بيسمع الكلام 🌱 #shorts",
         "views": 12,
         "published": "2026-12-29T18:00:37Z"
-      },
-      {
-        "id": "XZ5BL1n_v44",
-        "title": "السنة على نبتون ١٦٥ سنة أرضية 🪐 #shorts",
-        "views": 118,
-        "published": "2026-12-29T17:00:27Z"
-      },
-      {
-        "id": "7ixOcx-rfQk",
-        "title": "الزهرة أسخن كوكب مش عطارد 🔥 #shorts",
-        "views": 682,
-        "published": "2026-12-29T15:00:24Z"
       }
     ],
     "history": [
@@ -3207,6 +3207,11 @@
         "ts": "2026-12-31T09:03:15.530Z",
         "subs": 36,
         "views": 42264
+      },
+      {
+        "ts": "2026-12-31T17:21:13.647Z",
+        "subs": 36,
+        "views": 42588
       }
     ]
   },
