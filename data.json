@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-31T17:21:13.647Z",
+  "updated": "2026-12-31T22:50:56.085Z",
   "youtube": {
     "subs": 36,
     "views": 42588,
-    "videos": 123,
+    "videos": 125,
     "items": [
+      {
+        "id": "B5rN5qAU2vo",
+        "title": "ورقة قبل أي مكالمة شغل 📝 #shorts",
+        "views": 2,
+        "published": "2026-12-31T20:00:21Z"
+      },
+      {
+        "id": "W8JwwouTueE",
+        "title": "تاني قاعدة مونتاج: الحركة تكمل في نفس الاتجاه ✂️ #shorts",
+        "views": 7,
+        "published": "2026-12-31T18:00:18Z"
+      },
       {
         "id": "OWAYzsP4aIM",
         "title": "قفلة المكالمة: Thank you for calling ☎️ #shorts",
-        "views": 0,
+        "views": 14,
         "published": "2026-12-31T17:00:28Z"
       },
       {
         "id": "UEoKK7sqO9c",
         "title": "الاسم الغريب: قول للعميل الجملة دي 🎧 #shorts",
-        "views": 6,
+        "views": 20,
         "published": "2026-12-31T15:00:16Z"
       },
       {
         "id": "YfBzQYLTr80",
         "title": "أول جملة في أي مكالمة شغل: Good morning, how can I help you? 💬 #shorts",
-        "views": 50,
+        "views": 51,
         "published": "2026-12-30T15:00:10Z"
       },
       {
         "id": "PG0I5YCuzFE",
         "title": "سيريس أكبر جسم في حزام الكويكبات 🪨 #shorts",
-        "views": 101,
+        "views": 110,
         "published": "2026-12-30T15:00:07Z"
-      },
-      {
-        "id": "d4DnaJI0ylc",
-        "title": "قصة من تأليفنا: الأوشحة على المقاعد 🧣 #shorts",
-        "views": 19,
-        "published": "2026-12-29T20:00:39Z"
-      },
-      {
-        "id": "MiEKjZeBxLM",
-        "title": "قصة خيالية: الحوش اللي بيسمع الكلام 🌱 #shorts",
-        "views": 12,
-        "published": "2026-12-29T18:00:37Z"
       }
     ],
     "history": [
@@ -3210,6 +3210,11 @@
       },
       {
         "ts": "2026-12-31T17:21:13.647Z",
+        "subs": 36,
+        "views": 42588
+      },
+      {
+        "ts": "2026-12-31T22:50:56.085Z",
         "subs": 36,
         "views": 42588
       }
