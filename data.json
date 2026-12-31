@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-31T01:55:31.842Z",
+  "updated": "2026-12-31T09:03:15.530Z",
   "youtube": {
     "subs": 36,
-    "views": 42021,
+    "views": 42264,
     "videos": 120,
     "items": [
       {
         "id": "YfBzQYLTr80",
         "title": "أول جملة في أي مكالمة شغل: Good morning, how can I help you? 💬 #shorts",
-        "views": 33,
+        "views": 34,
         "published": "2026-12-30T15:00:10Z"
       },
       {
         "id": "PG0I5YCuzFE",
         "title": "سيريس أكبر جسم في حزام الكويكبات 🪨 #shorts",
-        "views": 84,
+        "views": 97,
         "published": "2026-12-30T15:00:07Z"
       },
       {
@@ -38,7 +38,7 @@
       {
         "id": "7ixOcx-rfQk",
         "title": "الزهرة أسخن كوكب مش عطارد 🔥 #shorts",
-        "views": 590,
+        "views": 682,
         "published": "2026-12-29T15:00:24Z"
       }
     ],
@@ -3202,6 +3202,11 @@
         "ts": "2026-12-31T01:55:31.842Z",
         "subs": 36,
         "views": 42021
+      },
+      {
+        "ts": "2026-12-31T09:03:15.530Z",
+        "subs": 36,
+        "views": 42264
       }
     ]
   },
