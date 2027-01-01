@@ -1,26 +1,26 @@
 {
-  "updated": "2027-01-01T03:34:57.328Z",
+  "updated": "2027-01-01T11:49:40.367Z",
   "youtube": {
     "subs": 36,
-    "views": 42588,
+    "views": 42742,
     "videos": 125,
     "items": [
       {
         "id": "B5rN5qAU2vo",
         "title": "ورقة قبل أي مكالمة شغل 📝 #shorts",
-        "views": 2,
+        "views": 13,
         "published": "2026-12-31T20:00:21Z"
       },
       {
         "id": "W8JwwouTueE",
         "title": "تاني قاعدة مونتاج: الحركة تكمل في نفس الاتجاه ✂️ #shorts",
-        "views": 7,
+        "views": 24,
         "published": "2026-12-31T18:00:18Z"
       },
       {
         "id": "OWAYzsP4aIM",
         "title": "قفلة المكالمة: Thank you for calling ☎️ #shorts",
-        "views": 14,
+        "views": 25,
         "published": "2026-12-31T17:00:28Z"
       },
       {
@@ -32,13 +32,13 @@
       {
         "id": "YfBzQYLTr80",
         "title": "أول جملة في أي مكالمة شغل: Good morning, how can I help you? 💬 #shorts",
-        "views": 51,
+        "views": 56,
         "published": "2026-12-30T15:00:10Z"
       },
       {
         "id": "PG0I5YCuzFE",
         "title": "سيريس أكبر جسم في حزام الكويكبات 🪨 #shorts",
-        "views": 125,
+        "views": 126,
         "published": "2026-12-30T15:00:07Z"
       }
     ],
@@ -3222,6 +3222,11 @@
         "ts": "2027-01-01T03:34:57.328Z",
         "subs": 36,
         "views": 42588
+      },
+      {
+        "ts": "2027-01-01T11:49:40.367Z",
+        "subs": 36,
+        "views": 42742
       }
     ]
   },
