@@ -1,45 +1,45 @@
 {
-  "updated": "2027-01-01T11:49:40.367Z",
+  "updated": "2027-01-01T19:33:41.885Z",
   "youtube": {
     "subs": 36,
-    "views": 42742,
-    "videos": 125,
+    "views": 42806,
+    "videos": 128,
     "items": [
+      {
+        "id": "spcYHPKjJFE",
+        "title": "تالت قاعدة مونتاج: الحركة تخرج وتدخل ✂️ #shorts",
+        "views": 0,
+        "published": "2027-01-01T18:00:24Z"
+      },
+      {
+        "id": "88cj8DsDcWc",
+        "title": "أول سؤال بعد السلام: How are you؟ 🙂 #shorts",
+        "views": 1,
+        "published": "2027-01-01T17:24:45Z"
+      },
+      {
+        "id": "A2TgTRF0T_E",
+        "title": "لو الكلام سريع: قول الجملة دي 🎧 #shorts",
+        "views": 19,
+        "published": "2027-01-01T15:00:35Z"
+      },
       {
         "id": "B5rN5qAU2vo",
         "title": "ورقة قبل أي مكالمة شغل 📝 #shorts",
-        "views": 13,
+        "views": 18,
         "published": "2026-12-31T20:00:21Z"
       },
       {
         "id": "W8JwwouTueE",
         "title": "تاني قاعدة مونتاج: الحركة تكمل في نفس الاتجاه ✂️ #shorts",
-        "views": 24,
+        "views": 33,
         "published": "2026-12-31T18:00:18Z"
       },
       {
         "id": "OWAYzsP4aIM",
         "title": "قفلة المكالمة: Thank you for calling ☎️ #shorts",
-        "views": 25,
+        "views": 34,
         "published": "2026-12-31T17:00:28Z"
-      },
-      {
-        "id": "UEoKK7sqO9c",
-        "title": "الاسم الغريب: قول للعميل الجملة دي 🎧 #shorts",
-        "views": 31,
-        "published": "2026-12-31T15:00:16Z"
-      },
-      {
-        "id": "YfBzQYLTr80",
-        "title": "أول جملة في أي مكالمة شغل: Good morning, how can I help you? 💬 #shorts",
-        "views": 56,
-        "published": "2026-12-30T15:00:10Z"
-      },
-      {
-        "id": "PG0I5YCuzFE",
-        "title": "سيريس أكبر جسم في حزام الكويكبات 🪨 #shorts",
-        "views": 126,
-        "published": "2026-12-30T15:00:07Z"
       }
     ],
     "history": [
@@ -3227,6 +3227,11 @@
         "ts": "2027-01-01T11:49:40.367Z",
         "subs": 36,
         "views": 42742
+      },
+      {
+        "ts": "2027-01-01T19:33:41.885Z",
+        "subs": 36,
+        "views": 42806
       }
     ]
   },
