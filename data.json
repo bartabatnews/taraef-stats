@@ -1,10 +1,16 @@
 {
-  "updated": "2027-01-01T19:33:41.885Z",
+  "updated": "2027-01-02T00:55:34.403Z",
   "youtube": {
     "subs": 36,
     "views": 42806,
-    "videos": 128,
+    "videos": 129,
     "items": [
+      {
+        "id": "5OFnvGUHra8",
+        "title": "في المكالمة: اسمع للآخر قبل ما ترد 🎧 #shorts",
+        "views": 6,
+        "published": "2027-01-01T20:00:24Z"
+      },
       {
         "id": "spcYHPKjJFE",
         "title": "تالت قاعدة مونتاج: الحركة تخرج وتدخل ✂️ #shorts",
@@ -20,26 +26,20 @@
       {
         "id": "A2TgTRF0T_E",
         "title": "لو الكلام سريع: قول الجملة دي 🎧 #shorts",
-        "views": 19,
+        "views": 55,
         "published": "2027-01-01T15:00:35Z"
       },
       {
         "id": "B5rN5qAU2vo",
         "title": "ورقة قبل أي مكالمة شغل 📝 #shorts",
-        "views": 18,
+        "views": 19,
         "published": "2026-12-31T20:00:21Z"
       },
       {
         "id": "W8JwwouTueE",
         "title": "تاني قاعدة مونتاج: الحركة تكمل في نفس الاتجاه ✂️ #shorts",
-        "views": 33,
+        "views": 35,
         "published": "2026-12-31T18:00:18Z"
-      },
-      {
-        "id": "OWAYzsP4aIM",
-        "title": "قفلة المكالمة: Thank you for calling ☎️ #shorts",
-        "views": 34,
-        "published": "2026-12-31T17:00:28Z"
       }
     ],
     "history": [
@@ -3230,6 +3230,11 @@
       },
       {
         "ts": "2027-01-01T19:33:41.885Z",
+        "subs": 36,
+        "views": 42806
+      },
+      {
+        "ts": "2027-01-02T00:55:34.403Z",
         "subs": 36,
         "views": 42806
       }
